@@ -1,0 +1,62 @@
+export const pricingPlans = [
+  {
+    id: "ui-ux",
+    title: "UI/UX Prototyping",
+    price: "Starts from Rp 1.5M",
+    timeline: "1 - 2 Weeks",
+    popular: false,
+    description: "Pixel-perfect, user-centric designs focused on maximizing conversions and brand identity.",
+    features: [
+      "Wireframing & User Journey",
+      "Interactive Figma Prototypes",
+      "Design System & Style Guide",
+      "Mobile & Desktop Responsive",
+      "Source Asset Handoff",
+    ],
+  },
+  {
+    id: "web-dev",
+    title: "Web Development",
+    price: "Starts from Rp 3M",
+    timeline: "2 - 4 Weeks",
+    popular: true, 
+    description: "High-performance, SEO-optimized websites built with modern frameworks to scale your business.",
+    features: [
+      "Custom Next.js/React Codebase",
+      "Fully Responsive (Mobile-First)",
+      "CMS / Admin Dashboard included",
+      "Basic SEO & Analytics Setup",
+      "3 Months Free Bug-fix Support",
+    ],
+  },
+  {
+    id: "ai-integration",
+    title: "AI & Automation",
+    price: "Starts from Rp 5M",
+    timeline: "2 - 4 Weeks",
+    popular: false,
+    description: "Automate workflows and enhance customer experience with cutting-edge AI technology.",
+    features: [
+      "Custom OpenAI / LLM Agents",
+      "Automated Customer Support Bot",
+      "Business Data Processing",
+      "API Integration & Webhooks",
+      "Seamless Platform Integration",
+    ],
+  },
+  {
+    id: "app-dev",
+    title: "App Development",
+    price: "Starts from Rp 15M",
+    timeline: "1 - 3 Months",
+    popular: false,
+    description: "Robust cross-platform applications built for iOS and Android with seamless performance.",
+    features: [
+      "Flutter / React Native Stack",
+      "Custom UI/UX Implementation",
+      "Secure Backend & Database API",
+      "Play Store & App Store Deployment",
+      "Full Source Code Handover",
+    ],
+  }
+];
